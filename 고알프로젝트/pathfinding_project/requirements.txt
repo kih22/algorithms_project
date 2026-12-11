@@ -1,1 +1,2 @@
-pandas>=2.0\nmatplotlib>=3.7\n
+pandas>=2.0
+matplotlib>=3.7
